@@ -30,6 +30,7 @@ Python2.7 설치
 **1. bash_profile 에 등록**  
 `[root@MCNServer ~]# vi .bash_profile`  
 `. /opt/rh/python27/enable` 다음을 추가한다.  
+
 **2. Check Python Version.**  
 `[root@MCNServer ~]# python -V`  
 `Python 2.7.8`
