@@ -1,1 +1,1 @@
-Welcome to the MCNTacticsServer wiki!
+[1.Python2.7.x 설치](https://github.com/jeremy2spade/MCNTacticsServer.wiki.git)
