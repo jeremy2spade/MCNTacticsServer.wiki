@@ -1,1 +1,2 @@
-[1.Python2.7.x 설치](https://github.com/jeremy2spade/MCNTacticsServer/wiki/Python-2.7.9-%EC%84%A4%EC%B9%98)
+###[1.Python2.7.x 설치](https://github.com/jeremy2spade/MCNTacticsServer/wiki/Python-2.7.9-%EC%84%A4%EC%B9%98)
+###[2.Django 설치](https://github.com/jeremy2spade/MCNTacticsServer/wiki/Django-%EC%84%A4%EC%B9%98)
