@@ -26,7 +26,10 @@ Python2.7 설치
 
 ##SCL 환경변수 등록
 *위 과정을 마쳤다 하더라도 재접속 하게되면 SCL을 이용 Python을 다시 구동해 줘야 한다.*
-*.bash_profile에 환경변수로 등록하자.*
-**1. bash_profile 에 등록**
+*.bash_profile에 환경변수로 등록하자.*  
+**1. bash_profile 에 등록**  
 `[root@MCNServer ~]# vi .bash_profile`  
 `. /opt/rh/python27/enable` 다음을 추가한다.  
+**2. Check Python Version.**  
+`[root@MCNServer ~]# python -V`  
+`Python 2.7.8`
