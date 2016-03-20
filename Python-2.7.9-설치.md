@@ -7,9 +7,10 @@ pip를 이용해 Django를 설치하게되면 1.8.x 이상의 버전이 설치�
 `Python 2.6.6`
 
 ##설치 및 시스템 등록
-**1. install [SCL(SoftwareCollections)](www.softwarecollections.org) repository.**  
-*centos6 의 기본 yum repository 를 이용해서는 Python2.6.x 버전까지만 설치할 수 있다.*
+*centos6 의 기본 yum repository 를 이용해서는 Python2.6.x 버전까지만 설치할 수 있다.*  
 *SCL 은 모든 버전의 소프트웨어 설치를 위한 Repository를 제공한다.*  
+
+**1. install [SCL(SoftwareCollections)](www.softwarecollections.org) repository.**  
 SCL 설치  
 `[root@MCNServer ~]# yum install centos-release-scl` 
 
