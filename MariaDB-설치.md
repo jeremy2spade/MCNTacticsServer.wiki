@@ -32,7 +32,8 @@ Enter password: [입력없이 리턴]
 ```
 
 ```
-MariaDB [(none)]> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('SetPassWord'); #SetPassWord에 원하는 비밀번호 입력
+MariaDB [(none)]> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('SetPassWord'); 
+#SetPassWord에 원하는 비밀번호 입력
 ```
 
 
