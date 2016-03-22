@@ -4,7 +4,7 @@
 ```
 [root@MCNServer ~]# vi /etc/yum.repos.d/MariaDB.repo
 
-# 아래를 입력 후 저장
+# 다음을 입력 후 저장
 [mariadb]
 name = MariaDB
 baseurl = http://yum.mariadb.org/10.0/centos6-amd64
